@@ -49,3 +49,17 @@ export const pileStatusLabels: Record<PileStatus, string> = {
   [PileStatus.FAULTY]: '故障',
   [PileStatus.MAINTENANCE]: '维护'
 };
+
+export enum MonitorRoute {
+  VEHICLE = '/vehicles',
+  CHARGING = '/charging',
+  ORDER = '/orders',
+  ROUTE = '/routes'
+}
+
+export const monitorRouteLabels: Record<MonitorRoute, string> = {
+  [MonitorRoute.VEHICLE]: '车辆监控',
+  [MonitorRoute.CHARGING]: '充电监控',
+  [MonitorRoute.ORDER]: '订单分析',
+  [MonitorRoute.ROUTE]: '路线监控'
+};
